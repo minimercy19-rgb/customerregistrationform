@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Customer Registration form</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="form-container" id="registerForm">
+  <h2>Create Account</h2>
+  <form onsubmit="return registerUser(event)">
+    <label for="name"> Name</label>
+    <input type="text" id="name" name="name" placeholder="e.g. Allan Dean" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" placeholder="Create password" required>
+
+    <label for="confirm-password">Confirm Password</label>
+    <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm password" required>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <div class="switch-link">
+    Already have an account? 
+    <a href="javascript:void(0)" onclick="showLogin()">Login here</a>
+  </div>
+</div>
+
+<!-- Login Form -->
+<div class="form-container" id="loginForm" style="display:none;">
+  <h2>Login</h2>
+  <form onsubmit="return loginUser(event)">
+    <label for="login-email">Email</label>
+    <input type="email" id="login-email" name="login-email" required>
+
+    <label for="login-password">Password</label>
+    <input type="password" id="login-password" name="login-password" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <div class="switch-link">
+    Don’t have an account? 
+    <a href="javascript:void(0)" onclick="showRegister()">Register here</a>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
